@@ -1,0 +1,34 @@
+/* index.css */
+html, body, #root {
+height: 100%;
+margin: 0;
+padding: 0;
+background-color: #f8f9fa; /* es un gris clarito de
+fondo */
+}
+/* Para que el contenido no se pegue al sidebar si
+decidimos usar position fixed */
+.contenido-principal {
+flex-grow: 1;
+min-height: 100vh;
+background-color: #f8f9fa; /* Asegura que TODO el
+fondo sea gris clarito */
+}
+
+/*Para las opciones de menú del SideBar*/
+.nav-link {
+color: white !important; /* Texto blanco por defecto */
+font-weight: bold; /* Negrita para destacar */
+text-decoration: none !important; /* Quitar el subrayado */
+padding: 10px; /* Espaciado para que sea más grande */
+border-radius: 5px; /* Bordes redondeados */
+transition: background 0.3s ease, color 0.3s ease; /* Animación suave */
+}
+.nav-link:hover {
+background-color: #74C69D !important; /* Amarillo brillante al pasar el mouse */
+color: black !important; /* Texto negro en hover */
+}
+.nav-link.active {
+background-color: #22C55E !important; /* Dorado para la opción activa */
+color: black !important; /* Texto negro para destacar */
+}
